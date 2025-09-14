@@ -1,0 +1,307 @@
+ <!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lycée Jean de la République</title>
+  <meta name="description" content="Lycée Jean de la République — enseignement secondaire, filières scientifiques, littéraires et techniques. Informations pratiques, admissions, actualités et contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#1f7a8c;--muted:#6b7280;--bg:#f6f8fb;--card:#fff;--max:1100px}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial; margin:0; background:var(--bg); color:#0f1724;line-height:1.45}
+    .container{max-width:var(--max);margin:0 auto;padding:20px}
+
+    header{background:linear-gradient(90deg,var(--accent),#0b6b7a); color:#fff}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font-weight:700;font-size:1.15rem}
+    .nav-links{display:flex;gap:12px;align-items:center}
+    .nav-links a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px;border-radius:8px}
+    .nav-links a:hover{background:rgba(255,255,255,0.06)}
+    a.btn{background:white;color:var(--accent);padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:18px;padding:34px 0;align-items:center}
+    .hero h1{margin:0;font-size:2rem}
+    .hero p{margin:10px 0;color:var(--muted)}
+    .hero .stat{display:flex;gap:14px;margin-top:12px}
+    .stat .item{background:rgba(255,255,255,0.08);padding:10px;border-radius:10px;text-align:center}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+
+    main{padding:28px 0}
+    footer{padding:26px 0;text-align:center;color:var(--muted)}
+    .grid-2{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+    .btn-primary{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block}
+    .contact-form input, .contact-form textarea{width:100%;padding:10px;margin-bottom:10px;border:1px solid #e6eef0;border-radius:8px}
+
+    .team {display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .avatar{height:90px;width:90px;border-radius:12px;background:#eef6f7;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    header .hamburger{display:none}
+    @media(max-width:880px){.hero{grid-template-columns:1fr}
+      .nav-links{display:none}
+      header .hamburger{display:block}
+      .container{padding:14px}
+      .grid-2{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .small{font-size:0.9rem;color:var(--muted)}
+    .lead{font-size:1.05rem}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:#e6f6f8;font-weight:700}
+
+    /* accessibility focus */
+    a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(31,122,140,0.2);outline-offset:3px}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Lycée Jean de la République</div>
+        <div class="nav-links" role="navigation" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#filieres">Filières</a>
+          <a href="#vie">Vie scolaire</a>
+          <a href="#admissions">Admissions</a>
+          <a href="#actualites">Actualités</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <a class="btn" href="#admissions">S'inscrire</a>
+          <button class="hamburger" aria-label="Ouvrir le menu">☰</button>
+        </div>
+      </nav>
+
+      <section class="hero" id="accueil">
+        <div>
+          <h1>Un lycée pour apprendre, créer et réussir</h1>
+          <p class="lead">Enseignement général et technique — ambiance bienveillante, réussite aux examens et préparation à l'orientation supérieure.</p>
+
+          <div class="stat" aria-hidden>
+            <div class="item"><div style="font-weight:800">1200</div><div class="small">élèves</div></div>
+            <div class="item"><div style="font-weight:800">45</div><div class="small">enseignants</div></div>
+            <div class="item"><div style="font-weight:800">+90%</div><div class="small">taux de réussite</div></div>
+          </div>
+
+          <p style="margin-top:14px"><a class="btn-primary" href="#filieres">Découvrir nos filières</a> <a class="small" href="#actualites">Voir les actualités</a></p>
+        </div>
+
+        <div style="text-align:center">
+          <img src="images/lycee.jpg" alt="Photo du lycée" style="width:100%;max-width:320px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.08)" />
+          <p class="small" style="margin-top:8px">Cours, laboratoires et espaces sportifs</p>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="filieres">
+      <h2>Nos filières</h2>
+      <p class="small">Des parcours adaptés aux ambitions des élèves — général, technique et options renforcées.</p>
+      <div class="cards" role="list">
+        <article class="card" role="listitem">
+          <h3>Bac Scientifique (S)</h3>
+          <p class="small">Maths, Physique, SVT — préparation aux études supérieures scientifiques et ingénierie.</p>
+          <p><strong>Options :</strong> Mathématiques appliquées, Informatique.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Bac Littéraire (L)</h3>
+          <p class="small">Littérature, langues et philosophie — pour les études en lettres, communication et sciences humaines.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Bac Technique (STI / STMG)</h3>
+          <p class="small">Parcours professionnalisant avec ateliers pratiques, TP et stages en entreprise.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="vie" style="margin-top:28px">
+      <h2>La vie au lycée</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Clubs et activités</h3>
+          <ul>
+            <li>Club robotique</li>
+            <li>Atelier théâtre</li>
+            <li>Journal scolaire</li>
+            <li>Sections sportives : football, basketball</li>
+          </ul>
+
+          <h3>Accompagnement</h3>
+          <p class="small">Orientation et accompagnement personnalisé par le conseiller d'orientation, aide aux devoirs et soutien scolaire après les cours.</p>
+
+          <h3>Infrastructures</h3>
+          <p class="small">Laboratoires de sciences, salle informatique, bibliothèque, cantine et gymnase.</p>
+        </div>
+
+        <aside class="card">
+          <h4>Événement à venir</h4>
+          <p class="small"><strong>Journée portes ouvertes</strong><br>Samedi 20 septembre — 09:00 à 13:00 — Inscription sur place.</p>
+
+          <h4>Horaires</h4>
+          <p class="small">Lundi - Vendredi : 07:30 - 16:30</p>
+
+          <h4>Contacts rapides</h4>
+          <p class="small">Secrétariat : +221 77 123 45 67<br>Email : contact@lycee-example.edu</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="equipe" style="margin-top:28px">
+      <h2>Notre équipe</h2>
+      <p class="small">Une équipe pédagogique et administrative engagée pour la réussite des élèves.</p>
+      <div class="team">
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar">MD</div>
+            <div>
+              <div style="font-weight:700">Mme A. Diop</div>
+              <div class="small">Proviseure</div>
+            </div>
+          </div>
+          <p class="small" style="margin-top:8px">Responsable pédagogique générale, coordination des filières.</p>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar">KT</div>
+            <div>
+              <div style="font-weight:700">M. K. Tine</div>
+              <div class="small">Chef des études</div>
+            </div>
+          </div>
+          <p class="small" style="margin-top:8px">Organisation des emplois du temps et suivi des examens.</p>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar">CS</div>
+            <div>
+              <div style="font-weight:700">Mme C. Sarr</div>
+              <div class="small">Conseillère d'orientation</div>
+            </div>
+          </div>
+          <p class="small" style="margin-top:8px">Conseil d'orientation, stages et insertion professionnelle.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" style="margin-top:28px">
+      <h2>Admissions & Inscription</h2>
+      <div class="grid-2">
+        <div>
+          <p class="small">Procédure simple en deux étapes : pré-inscription en ligne puis validation au secrétariat.</p>
+          <ol>
+            <li>Remplir le formulaire de pré-inscription (lien ou PDF)</li>
+            <li>Déposer le dossier complet au secrétariat (acte de naissance, dernière attestation, photos)</li>
+            <li>Paiement des frais d'inscription (au secrétariat)</li>
+          </ol>
+          <p class="small"><strong>Période :</strong> 1er juillet — 31 août</p>
+
+          <h4>Télécharger le dossier</h4>
+          <p><a href="/docs/dossier-inscription.pdf" class="small">Télécharger le dossier d'inscription (PDF)</a></p>
+        </div>
+
+        <aside class="card">
+          <h4>Secrétariat</h4>
+          <p class="small">Adresse : Rue de l'Éducation, Dakar<br>Tél : +221 77 123 45 67<br>Email : contact@lycee-example.edu</p>
+          <p class="small">Heures d'ouverture : Lundi - Vendredi, 08:00 - 16:00</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="actualites" style="margin-top:28px">
+      <h2>Actualités</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Rentrée scolaire — 8 septembre 2025</h3>
+          <p class="small">Organisation par niveaux ; consultez le calendrier pour la répartition des classes.</p>
+        </article>
+        <article class="card">
+          <h3>Résultats du concours interne</h3>
+          <p class="small">Liste affichée au secrétariat et sur notre mur d'annonces.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galerie" style="margin-top:28px">
+      <h2>Galerie</h2>
+      <p class="small">Quelques images des activités et des locaux.</p>
+      <div class="grid-3" aria-hidden>
+        <div class="card"><img src="images/activite1.jpg" alt="Activité 1" style="width:100%;border-radius:8px"/></div>
+        <div class="card"><img src="images/activite2.jpg" alt="Activité 2" style="width:100%;border-radius:8px"/></div>
+        <div class="card"><img src="images/activite3.jpg" alt="Activité 3" style="width:100%;border-radius:8px"/></div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contactez-nous</h2>
+      <div class="grid-2">
+        <div>
+          <p class="small">Envoyez-nous un message — nous répondrons sous 72 heures ouvrées.</p>
+
+          <!-- Exemple de formulaire fonctionnel avec Formspree (remplacez l'URL par la vôtre) -->
+          <form class="contact-form" method="POST" action="https://formspree.io/f/your-form-id">
+            <label class="small">Nom (obligatoire)</label>
+            <input type="text" name="name" required />
+            <label class="small">Email (obligatoire)</label>
+            <input type="email" name="email" required />
+            <label class="small">Objet</label>
+            <input type="text" name="subject" />
+            <label class="small">Message</label>
+            <textarea name="message" rows="5" required></textarea>
+            <button class="btn-primary" type="submit">Envoyer</button>
+          </form>
+
+          <p class="small" style="margin-top:10px">Si vous préférez, appelez-nous : +221 77 123 45 67</p>
+        </div>
+
+        <aside class="card">
+          <h4>Informations</h4>
+          <p class="small">Adresse : Rue de l'Éducation, Dakar — Coordonnées GPS disponibles sur demande.</p>
+          <h4>Réseaux</h4>
+          <p class="small">Suivez-nous : Facebook · Twitter · Instagram</p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div class="small">© 2025 Lycée Jean de la République — Tous droits réservés</div>
+        <div class="small">Mentions légales · Politique de confidentialité</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small progressive enhancements
+    document.querySelectorAll('.hamburger').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const nav = document.querySelector('.nav-links');
+        if(nav.style.display==='flex') nav.style.display='none'; else nav.style.display='flex';
+      })
+    });
+
+    // basic form feedback
+    const form = document.querySelector('.contact-form');
+    if(form){
+      form.addEventListener('submit', e=>{
+        // allow Formspree submission but give immediate feedback
+        const btn = form.querySelector('button');
+        btn.disabled = true; btn.textContent = 'Envoi...';
+        setTimeout(()=>{ btn.disabled=false; btn.textContent='Envoyer'; }, 3000);
+      })
+    }
+  </script>
+</body>
+</html>
